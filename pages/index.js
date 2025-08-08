@@ -10,6 +10,8 @@ export async function getServerSideProps({ req }) {
 export default function Home({ nonce, env }) {
   const handleClick = () => {
     console.log("✅ Button clicked");
+    const loginUrl = `https://identity.toasttest.stpldevs.com`;
+    window.location.href = loginUrl;
   };
 
   return (
